@@ -31,6 +31,7 @@ $deps = @(
     "tabulate",
     "colorama",
     "tqdm",
+    "tinytag",
     "sqlcipher3-wheels"
 )
 pip install $deps -q
