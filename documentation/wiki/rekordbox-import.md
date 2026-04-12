@@ -14,7 +14,7 @@ optionally name it:
 python seekr.py -i tracks.json -d Z:\media\audio\music --score 80 --playlist "my set"
 ```
 
-the XML is saved to `OUTPUT/` next to seekr.py.
+the XML is saved to `OUTPUT/` next to seekr.py — this folder is in your seekr install directory (`~/seekr` default).
 
 ## import into rekordbox
 
