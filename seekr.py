@@ -134,6 +134,7 @@ class LoadingDisplay:
         self.phase = ""
         self._live = None
         self._spinner = RichSpinner("line" if console.legacy_windows else "dots")
+        self._last_width = None
 
     def __enter__(self):
         return self
@@ -192,6 +193,18 @@ class LoadingDisplay:
             self._live.start()
 
     def _build_panel(self):
+        # detect terminal resize and invalidate Rich's cached shape so the
+        # cursor-up math resets — otherwise a mid-run resize stacks frames.
+        # touches a Rich internal (_live_render._shape); stable across 13.x.
+        current_width = console.size.width
+        if self._last_width is not None and current_width != self._last_width:
+            if self._live is not None:
+                try:
+                    self._live._live_render._shape = None
+                except Exception:
+                    pass
+        self._last_width = current_width
+
         lines = []
         for step in self.steps:
             if step["status"] == "done":

@@ -8,7 +8,7 @@ seekr matches your streaming playlists against your local music - your **filesys
 - works best on windows 11 with PowerShell 7  <br>
 - macOS/linux support tbd  <br>
 - requires python  <br>
-- 2 step usage: pwsh setup → python launch<br>
+- run setup.ps1 → use desktop shortcut or `python seekr.py`<br>
 <br>
 
 # features & use case
@@ -25,15 +25,17 @@ no more searching track by track and manually creating crates from your streamin
 # instructions for using seekr
 ## setup
 
-1. clone or download the repo to your Computer, and extract 
-2. run the setup script from inside the extracted folder:
+1. download or clone the repo
+2. run the setup script:
    ```powershell
    .\setup.ps1
    ```
 
+the installer checks prerequisites, installs seekr to your home directory (`~/seekr` default), and creates a desktop shortcut.
+
 ## usage
 
-1. after setup is ran, run seekr:
+1. launch seekr from the **desktop shortcut**, or run it manually:
 ```python
 python seekr.py
 ```

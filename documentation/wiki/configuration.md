@@ -4,7 +4,7 @@ all settings, config files, and CLI flags.
 
 ## configuration file
 
-`seekr-config.json` sits next to `seekr.py` and stores persistent settings. it's created automatically when you configure directories in interactive mode, or you can create it manually:
+`seekr-config.json` sits next to `seekr.py` and stores persistent settings. after installation, this is your seekr install directory (`~/seekr` default). it's created automatically when you configure directories in interactive mode, or you can create it manually:
 
 ```json
 {

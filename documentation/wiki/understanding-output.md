@@ -119,4 +119,4 @@ see [rekordbox import](rekordbox-import.md) for how to get this into rekordbox.
 
 ## where files go
 
-all generated files are saved in the `OUTPUT/` folder next to `seekr.py`. filenames are timestamped so multiple runs don't overwrite each other.
+all generated files are saved in the `OUTPUT/` folder next to `seekr.py` — this folder is in your seekr install directory (`~/seekr` default). filenames are timestamped so multiple runs don't overwrite each other.

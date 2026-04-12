@@ -9,7 +9,7 @@ when you point seekr at a music directory with `-d`, it builds a SQLite database
 - ID3 tags (title, artist, album, year, genre)
 - pre-computed normalized tokens for fast matching
 
-the index lives in `.seekr-index/` next to `seekr.py`. each music directory gets its own database file (named by hash), so you can index multiple directories independently.
+the index lives in `.seekr-index/` next to `seekr.py` — after installation, this is in your seekr install directory (`~/seekr` default). each music directory gets its own database file (named by hash), so you can index multiple directories independently.
 
 ## first run
 
